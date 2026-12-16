@@ -58,6 +58,8 @@
 | **File** | Built-in | Local encrypted database read/write |
 | **Sharing** | Built-in | Sharing/exporting backup files |
 
+*Note: The custom extensions **BiometricVault** and **SafeClipboard** were developed with the help of **Gemini Antigravity**.*
+
 ---
 
 ## 📥 Installation
