@@ -37,7 +37,7 @@
 
 ---
 
-## 💾 Backup, Restore & Biometrics Notes
+## 💾 Backup, Restore & Unlock Settings
 
 > [!WARNING]
 > **Uninstalling CryptoPass permanently deletes the local database.** Always make a backup before uninstalling or switching devices.
@@ -45,7 +45,8 @@
 * **Export Backup:** Go to **Settings → `Export Backup Database`** to save a copy of your encrypted database.
 * **Import Backup:** Go to **Settings → `Import Backup Database`** to restore your saved database.  
   *Note: The first time you use this option, the app will request permissions. After granting them, run **`Import Backup Database`** once more to complete the import.*
-* **Biometrics After Reinstall:** If you uninstall and reinstall the app (even after importing your backup), **biometric unlock will stop working** and must be reconfigured from **Settings** (hardware keys in Android Keystore are wiped upon uninstall or biometric changes).
+* **Biometric Setup:** Configure fingerprint unlock via **Settings → `Setup fingerprint`**. If you uninstall and reinstall the app (even after importing your backup), **biometric unlock will stop working** and must be reconfigured via **`Setup fingerprint`** (hardware keys in Android Keystore are wiped upon uninstall or biometric changes).
+* **Manual Master Password Entry:** To enable typing your master password manually, turn on the **`Manual password entry`** switch in **Settings**.
 
 ---
 
